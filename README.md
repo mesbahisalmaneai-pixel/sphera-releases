@@ -82,8 +82,8 @@ If anything does not match, do not install the file, and tell us.
 
 ## Privacy
 
-SPHERA works offline. Your data stays on your phone unless you choose the optional cloud account
-or the optional AI assistant. No ads, no analytics, no tracking, and your data is never sold. The
+SPHERA works offline. Your data stays on your phone unless you choose the optional cloud account.
+The assistant (Intelligence) runs entirely on your phone and uses no external AI service. No ads, no analytics, no tracking, and your data is never sold. The
 full policy, in English, French and Arabic: **[PRIVACY.md](PRIVACY.md)**. It is also in the app:
 Settings > About > Privacy policy.
 

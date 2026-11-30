@@ -12,7 +12,7 @@ Official contact for support, questions and requests about your data: sphera.sup
 
 ## In short
 
-- SPHERA works offline. What you enter stays on your phone unless you choose to use the optional SPHERA cloud account or the optional AI assistant, or you make a backup file yourself.
+- SPHERA works offline. What you enter stays on your phone unless you choose to use the optional SPHERA cloud account, or you make a backup file yourself.
 - No advertising, no analytics, no tracking. We never sell your data and do not use it to profile you.
 - You can delete everything: your data in the app, and your cloud account with all its data from inside the app.
 
@@ -30,7 +30,7 @@ Android's automatic backup to Google Drive and phone-to-phone transfer are switc
 If you create a cloud account, we process:
 
 - your email address and password (the password is stored by our provider as a secure hash);
-- after you confirm your email address: a copy of your records and photos listed above, to keep them in sync between your phones. The local login, App Lock, the AI key, the assistant conversation and device settings (theme, language, notifications) are never sent.
+- after you confirm your email address: a copy of your records and photos listed above, to keep them in sync between your phones. The local login, App Lock, the assistant conversation and device settings (theme, language, notifications) are never sent.
 
 Purpose: your account, and syncing and keeping your data across devices, which is the service you ask for.
 
@@ -46,9 +46,9 @@ Our providers keep technical logs (such as IP address, time and request) for sec
 
 When it is switched on, the cloud sign-up, sign-in and password reset forms use Cloudflare Turnstile to tell people from bots. Cloudflare processes technical signals from your device and browser for this. We only receive a one-time pass or fail token.
 
-## Optional AI assistant
+## Assistant (Intelligence)
 
-The assistant answers offline by default. AI mode is off until you turn it on with your own Anthropic API key. Then your question and a summary of your statistics (game names, counts, totals, prices) are sent to Anthropic (United States) to write the answer. Email addresses, Account IDs and notes are never sent. Your key is kept only in Android's secure storage on your phone. Anthropic's terms apply to the use of your key.
+The assistant works entirely on your phone. Your questions and its answers are never sent anywhere, and SPHERA uses no external AI service. The conversation is kept on your phone until you clear it. If you had added an AI key in an earlier version, SPHERA deleted it from your phone when it was updated.
 
 ## Other connections
 
@@ -68,7 +68,7 @@ We do not sell or rent your data. It is shared only with the providers named abo
 
 ## International transfers
 
-Supabase (our servers) and Brevo process data in the European Union. GitHub, Cloudflare and Anthropic are based in the United States and use their own safeguards for international transfers.
+Supabase (our servers) and Brevo process data in the European Union. GitHub and Cloudflare are based in the United States and use their own safeguards for international transfers.
 
 ## How long we keep data
 
@@ -80,7 +80,7 @@ Supabase (our servers) and Brevo process data in the European Union. GitHub, Clo
 
 Depending on where you live (for example the GDPR in the European Union, or Law 09-08 in Morocco), you can access, correct, export or delete your data, object to its use, and withdraw your consent at any time.
 
-- In the app: edit or delete your records, make a backup file (export), delete your cloud account, turn off AI mode.
+- In the app: edit or delete your records, make a backup file (export), delete your cloud account, clear the assistant conversation.
 - Otherwise: contact us at sphera.support.official@gmail.com.
 
 You can also complain to your data protection authority (for example the CNDP in Morocco, or your national authority in the EU).
@@ -108,7 +108,7 @@ Contact officiel pour l'assistance, les questions et les demandes concernant vos
 
 ## En bref
 
-- SPHERA fonctionne hors ligne. Ce que vous saisissez reste sur votre téléphone, sauf si vous choisissez d'utiliser le compte cloud SPHERA ou l'assistant IA (tous deux facultatifs), ou si vous créez vous-même un fichier de sauvegarde.
+- SPHERA fonctionne hors ligne. Ce que vous saisissez reste sur votre téléphone, sauf si vous choisissez d'utiliser le compte cloud SPHERA (facultatif), ou si vous créez vous-même un fichier de sauvegarde.
 - Pas de publicité, pas de statistiques d'audience, pas de pistage. Nous ne vendons jamais vos données et ne les utilisons pas pour établir votre profil.
 - Vous pouvez tout supprimer : vos données dans l'application, et votre compte cloud avec toutes ses données depuis l'application.
 
@@ -126,7 +126,7 @@ La sauvegarde automatique d'Android sur Google Drive et le transfert d'un télé
 Si vous créez un compte cloud, nous traitons :
 
 - votre adresse e-mail et votre mot de passe (conservé par notre prestataire sous forme d'empreinte sécurisée) ;
-- après confirmation de votre adresse e-mail : une copie de vos données et photos décrites ci-dessus, pour les synchroniser entre vos téléphones. La connexion locale, le verrouillage, la clé IA, la conversation avec l'assistant et les réglages de l'appareil (thème, langue, notifications) ne sont jamais envoyés.
+- après confirmation de votre adresse e-mail : une copie de vos données et photos décrites ci-dessus, pour les synchroniser entre vos téléphones. La connexion locale, le verrouillage, la conversation avec l'assistant et les réglages de l'appareil (thème, langue, notifications) ne sont jamais envoyés.
 
 Finalité : votre compte, ainsi que la synchronisation et la conservation de vos données entre vos appareils, c'est-à-dire le service que vous demandez.
 
@@ -142,9 +142,9 @@ Nos prestataires conservent des journaux techniques (adresse IP, heure, requête
 
 Lorsqu'elle est activée, les formulaires d'inscription, de connexion et de réinitialisation du compte cloud utilisent Cloudflare Turnstile pour distinguer les personnes des robots. Cloudflare traite pour cela des signaux techniques de votre appareil et de votre navigateur. Nous recevons seulement un jeton à usage unique (réussite ou échec).
 
-## Assistant IA (facultatif)
+## Assistant (Intelligence)
 
-Par défaut, l'assistant répond hors ligne. Le mode IA reste désactivé jusqu'à ce que vous l'activiez avec votre propre clé API Anthropic. Votre question et un résumé de vos statistiques (noms de jeux, nombres, totaux, prix) sont alors envoyés à Anthropic (États-Unis) pour rédiger la réponse. Les adresses e-mail, les Account ID et les notes ne sont jamais envoyés. Votre clé est conservée uniquement dans le stockage sécurisé d'Android sur votre téléphone. Les conditions d'Anthropic s'appliquent à l'utilisation de votre clé.
+L'assistant fonctionne entièrement sur votre téléphone. Vos questions et ses réponses ne sont jamais envoyées, et SPHERA n'utilise aucun service d'IA externe. La conversation reste sur votre téléphone jusqu'à ce que vous l'effaciez. Si vous aviez ajouté une clé IA dans une version précédente, SPHERA l'a supprimée de votre téléphone lors de la mise à jour.
 
 ## Autres connexions
 
@@ -164,7 +164,7 @@ Nous ne vendons ni ne louons vos données. Elles ne sont partagées qu'avec les 
 
 ## Transferts internationaux
 
-Supabase (nos serveurs) et Brevo traitent les données dans l'Union européenne. GitHub, Cloudflare et Anthropic sont établis aux États-Unis et appliquent leurs propres garanties pour les transferts internationaux.
+Supabase (nos serveurs) et Brevo traitent les données dans l'Union européenne. GitHub et Cloudflare sont établis aux États-Unis et appliquent leurs propres garanties pour les transferts internationaux.
 
 ## Durée de conservation
 
@@ -176,7 +176,7 @@ Supabase (nos serveurs) et Brevo traitent les données dans l'Union européenne.
 
 Selon l'endroit où vous vivez (par exemple le RGPD dans l'Union européenne, ou la loi 09-08 au Maroc), vous pouvez accéder à vos données, les corriger, les exporter ou les supprimer, vous opposer à leur utilisation et retirer votre consentement à tout moment.
 
-- Dans l'application : modifier ou supprimer vos données, créer un fichier de sauvegarde (export), supprimer votre compte cloud, désactiver le mode IA.
+- Dans l'application : modifier ou supprimer vos données, créer un fichier de sauvegarde (export), supprimer votre compte cloud, effacer la conversation avec l'assistant.
 - Sinon : écrivez-nous à sphera.support.official@gmail.com.
 
 Vous pouvez aussi déposer une réclamation auprès de l'autorité de protection des données (par exemple la CNDP au Maroc, ou l'autorité nationale de votre pays dans l'UE).
@@ -208,7 +208,7 @@ Nous mettrons cette politique à jour lorsque l'application changera ce qu'elle 
 
 ## باختصار
 
-- يعمل SPHERA دون اتصال بالإنترنت. ما تُدخله يبقى على هاتفك، إلا إذا اخترت استخدام حساب SPHERA السحابي أو مساعد الذكاء الاصطناعي (وكلاهما اختياري)، أو أنشأت بنفسك ملف نسخة احتياطية.
+- يعمل SPHERA دون اتصال بالإنترنت. ما تُدخله يبقى على هاتفك، إلا إذا اخترت استخدام حساب SPHERA السحابي (اختياري)، أو أنشأت بنفسك ملف نسخة احتياطية.
 - لا إعلانات، ولا تحليلات استخدام، ولا تتبّع. لا نبيع بياناتك أبدًا ولا نستخدمها لتكوين ملف عنك.
 - يمكنك حذف كل شيء: بياناتك داخل التطبيق، وحسابك السحابي مع جميع بياناته من داخل التطبيق.
 
@@ -226,7 +226,7 @@ Nous mettrons cette politique à jour lorsque l'application changera ce qu'elle 
 إذا أنشأت حسابًا سحابيًا، فإننا نعالج:
 
 - بريدك الإلكتروني وكلمة المرور (يحفظها مزوّد الخدمة كبصمة مشفّرة آمنة)؛
-- بعد تأكيد بريدك الإلكتروني: نسخة من سجلاتك وصورك المذكورة أعلاه، لمزامنتها بين هواتفك. لا يتم أبدًا إرسال تسجيل الدخول المحلي، ولا قفل التطبيق، ولا مفتاح الذكاء الاصطناعي، ولا محادثة المساعد، ولا إعدادات الجهاز (المظهر، اللغة، الإشعارات).
+- بعد تأكيد بريدك الإلكتروني: نسخة من سجلاتك وصورك المذكورة أعلاه، لمزامنتها بين هواتفك. لا يتم أبدًا إرسال تسجيل الدخول المحلي، ولا قفل التطبيق، ولا محادثة المساعد، ولا إعدادات الجهاز (المظهر، اللغة، الإشعارات).
 
 الغرض: حسابك، ومزامنة بياناتك وحفظها بين أجهزتك، وهي الخدمة التي تطلبها.
 
@@ -242,9 +242,9 @@ Nous mettrons cette politique à jour lorsque l'application changera ce qu'elle 
 
 عند تفعيله، تستخدم نماذج التسجيل وتسجيل الدخول وإعادة تعيين كلمة المرور في الحساب السحابي خدمة Cloudflare Turnstile للتمييز بين الأشخاص والروبوتات. تعالج Cloudflare لذلك إشارات تقنية من جهازك ومتصفحك. لا نتلقى سوى رمز لمرة واحدة (نجاح أو فشل).
 
-## مساعد الذكاء الاصطناعي (اختياري)
+## المساعد (الذكاء)
 
-يجيب المساعد دون اتصال بشكل افتراضي. يبقى وضع الذكاء الاصطناعي معطّلًا حتى تفعّله بمفتاح Anthropic API الخاص بك. عندها يُرسل سؤالك وملخّص لإحصائياتك (أسماء الألعاب، الأعداد، المجاميع، الأسعار) إلى Anthropic (الولايات المتحدة) لكتابة الإجابة. لا تُرسل أبدًا عناوين البريد الإلكتروني ولا Account ID ولا الملاحظات. يُحفظ مفتاحك فقط في التخزين الآمن لأندرويد على هاتفك. تسري شروط Anthropic على استخدام مفتاحك.
+يعمل المساعد بالكامل على هاتفك. لا تُرسل أسئلتك ولا إجاباته إلى أي جهة، ولا يستخدم SPHERA أي خدمة ذكاء اصطناعي خارجية. تبقى المحادثة على هاتفك حتى تمسحها. إذا كنت قد أضفت مفتاح ذكاء اصطناعي في إصدار سابق، فقد حذفه SPHERA من هاتفك عند التحديث.
 
 ## اتصالات أخرى
 
@@ -264,7 +264,7 @@ Nous mettrons cette politique à jour lorsque l'application changera ce qu'elle 
 
 ## النقل الدولي للبيانات
 
-تعالج Supabase (خوادمنا) وBrevo البيانات داخل الاتحاد الأوروبي. أما GitHub وCloudflare وAnthropic فمقرّها في الولايات المتحدة وتطبّق ضماناتها الخاصة لنقل البيانات دوليًا.
+تعالج Supabase (خوادمنا) وBrevo البيانات داخل الاتحاد الأوروبي. أما GitHub وCloudflare فمقرّهما في الولايات المتحدة وتطبّق ضماناتها الخاصة لنقل البيانات دوليًا.
 
 ## مدة الاحتفاظ بالبيانات
 
@@ -276,7 +276,7 @@ Nous mettrons cette politique à jour lorsque l'application changera ce qu'elle 
 
 حسب مكان إقامتك (مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي، أو القانون 09-08 في المغرب)، يمكنك الوصول إلى بياناتك وتصحيحها وتصديرها وحذفها، والاعتراض على استخدامها، وسحب موافقتك في أي وقت.
 
-- داخل التطبيق: تعديل سجلاتك أو حذفها، وإنشاء ملف نسخة احتياطية (تصدير)، وحذف حسابك السحابي، وإيقاف وضع الذكاء الاصطناعي.
+- داخل التطبيق: تعديل سجلاتك أو حذفها، وإنشاء ملف نسخة احتياطية (تصدير)، وحذف حسابك السحابي، ومسح محادثة المساعد.
 - خلاف ذلك: راسلنا على sphera.support.official@gmail.com.
 
 يمكنك أيضًا تقديم شكوى إلى هيئة حماية البيانات (مثل اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي CNDP في المغرب، أو الهيئة الوطنية في بلدك داخل الاتحاد الأوروبي).
